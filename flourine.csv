@@ -1,0 +1,35 @@
+Sl. No.,State/UT,Parts of Districts having Fluoride > 1.5 mg/L,Number of Samples Analysed,Samples with Concentration >1.5 mg/l,% Samples with Concentration >1.5 mg/l
+1,Andaman and Nicobar Islands,NA,113,0,0
+2,Andhra Pradesh,"Alluri Sita Rama Raju, Anakapalli, Ananthapur, Annamayya, Bapatla, Chittoor, East Godavari, Kurnool, Nandyal, Nellore, NTR, Palnadu, Prakasham, Sri Satya Sai, Srikakulam, Tirupathi, YSR Kadapa",1149,130,11.31
+3,Arunachal Pradesh,NA,12,0,0
+4,Assam,NA,155,0,0
+5,Bihar,"Banka, Gaya, Jamui, Nalanda, Nawada, Seikhpura",808,37,4.58
+6,Chandigarh,NA,8,0,0
+7,Chhattisgarh,"Janjgir Champa, Kanker, Korba, Koriya, Mahasamund, Raigarh, Rajnandgaon, Surajpur",783,14,1.79
+8,Dadra and Nagar Haveli,NA,10,0,0
+9,Daman and Diu,NA,7,0,0
+10,Delhi,"New Delhi, North, North West, Shahdara, South, South West",103,17,16.5
+11,Goa,NA,10,0,0
+12,Gujarat,"Ahmedabad, Amreli, Anand, Arvalli, Banaskantha, Bhavnagar, Botad, Chhota udepur, Dahod, Devbhoomi Dwarka, Gir Somnath, Jamnagar, Junagadh, Kachchh, Mahesana, Morbi, Narmada, Panchmahal, Patan, Porbandar, Rajkot, Sabarkantha, Surat, Surendranagar, Vadodara",632,88,13.92
+13,Haryana,"Bhiwani, Charkhi Dadri, Fatehabad, Gurugram, Hisar, Jhajjar, Jind, Karnal, Mahendragarh, Mewat, Palwal, Panchkula, Panipat, Rewari, Rohtak, Sirsa, Sonipat",879,208,23.66
+14,Himachal Pradesh,"Sirmour, UNA",171,2,1.17
+15,Jammu and Kashmir,NA,250,0,0
+16,Jharkhand,"Bokaro, Chatra, Dhanbad, Godda, Koderma, Latehar, Palamu, Ramgarh",397,11,2.77
+17,Karnataka,"Bellary, Bengaluru Rural, Bijapur, Chikballapur, Chitradurga, Davanagere, Dharwad, Gadag, Gulbarga, Haveri, Kolar, Koppal, Mandya, Mysore, Raichur, RAMANAGARA, Tumkur, Vijayanagara, Yadgir",345,61,17.68
+18,Kerala,Palakkad,342,1,0.29
+19,Madhya Pradesh,"Alirajpur, Chhindwara, Dewas, Dhar, Katni, Mandla",589,6,1.02
+20,Maharashtra,"Akola, Bhandara, Buldhana, Chandrapur, Gadchiroli, Hingoli, Nandurbar, Osmanabad, Parbhani, Yavatmal",1567,30,1.91
+21,Meghalaya,NA,39,0,0
+22,Mizoram,NA,3,0,0
+23,Nagaland,NA,6,0,0
+24,Odisha,"Anugul, Balangir, Bargarh, Jharsuguda, Nayagarh, Nuapada, Puri, Sambalpur, Sonapur, Sundargarh",625,28,4.48
+25,Puducherry,NA,4,0,0
+26,Punjab,"Amritsar, Bathinda, Faridkot, Fatehgarh sahib, Fazilka, Ferozepur, Gurdaspur, Hoshiarpur, Jalandhar, Mansa, Moga, Muktsar, Nawanshahr, Patiala, Sangrur, SAS Nagar, Tarn Taran",922,127,13.77
+27,Rajasthan,"Ajmer, Alwar , Banswara, Barmer, Bharatpur, Bhilwara, Bikaner, Bundi, Chittaurgarh, Churu, Dausa, Dhaulpur, Dungarpur, Ganganagar, Hanumangarh, Jaipur, Jaisalmer, Jalore, Jhalawar, Jhunjhunu, Jodhpur, Karauli, Nagaur, Pali, Pratapgarh, Rajsamand, Sawai Madhopur, Sikar, Sirohi, Tonk, Udaipur",630,272,43.17
+28,Tamil Nadu,"Ariyalur, Chennai,Coimbatore, Cuddalore, Dharmapuri, Dindigul, Erode, Karur, Krishnagiri, Madurai, Namakkal, Nilgiris, Perambalur, Pudukkottai, Salem, Theni, Tirunelveli, Tuticorin, Vellore, Villupuram, Virudhunagar",916,89,9.72
+29,Telangana,"Adilabad, B.Kothagudem, Hanamkonda, Hyderabad, Jagtial, Jangaon, Kamareddy, Karimnagar, KB Asifabad, Khammam, Mahabubnagar, Mancherial, Medak, Medchal Malkanjgiri, Nagarkurnool, Nalgonda, Nirmal, Nizamabad, Pedapalle, R. SIRCILLA, Rangareddy, Sangareddy, Siddipet, Suryapet, Vikarabad, Wanaparthy, Warangal, Yadadri Bhuvanagiri",1150,171,14.87
+30,Tripura,NA,81,0,0
+31,Uttar Pradesh,"Agra, Aligarh, Auraiya, Azamgarh, Bulandshahar, Farrukhabad, Fatehpur, Firozabad, G.B. Nagar, Ghazipur, Hathras, Jhansi, Kannauj, Kanpur Dehat, Kanpur Nagar, Kaushambi, Lalitpur, Lucknow, Mahoba, Mainpuri, Mathura, Meerut, Pratapgarh, Prayagraj, Raebareli, Sonbhadra, Unnao",1387,79,5.7
+32,Uttarakhand,Almora,207,1,0.48
+33,West Bengal,"Birbhum, Dakshin Dinajpur, Paschim Bardhaman",959,7,0.73
+Grand Total,Grand Total,Grand Total,15259,1379,9.04

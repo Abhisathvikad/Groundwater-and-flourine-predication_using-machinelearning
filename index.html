@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ground Water Prediction</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💧 Ground Water & Soil Analysis (Andhra Pradesh)</h1>
+
+    <div class="input-section">
+      <label>Enter District Name:</label>
+      <input type="text" id="district" placeholder="e.g., Guntur" />
+
+      <label>Enter Village Pincode:</label>
+      <input type="text" id="pincode" placeholder="e.g., 522201" />
+
+      <button onclick="showMap()">Show Location</button>
+    </div>
+
+    <div id="map-container">
+      <iframe id="mapFrame" width="100%" height="300" style="border:0;" loading="lazy"></iframe>
+    </div>
+
+    <div class="upload-section">
+      <label>Upload Soil Images:</label>
+      <input type="file" id="soilImages" accept="image/*" multiple />
+    </div>
+
+    <button class="predict-btn" onclick="predictGroundWater()">Predict</button>
+
+    <div class="output-section" id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

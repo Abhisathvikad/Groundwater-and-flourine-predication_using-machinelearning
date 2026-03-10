@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ground Water Evaluation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💧 Ground Water & Soil Analysis (Andhra Pradesh)</h1>
+
+    <div class="input-section">
+      <label>Enter Village Name:</label>
+      <input type="text" id="village" placeholder="e.g., Mangalagiri" />
+
+      <label>Enter Village Pincode:</label>
+      <input type="text" id="pincode" placeholder="e.g., 522201" />
+
+      <button onclick="showMap()">Show Location</button>
+    </div>
+
+    <div id="map-container">
+      <iframe id="mapFrame" width="100%" height="300" style="border:0;" loading="lazy"></iframe>
+    </div>
+
+    <div class="upload-section">
+      <label>Upload Soil Images:</label>
+      <input type="file" id="soilImages" accept="image/*" multiple />
+    </div>
+
+    <!-- Changed Predict button to Evaluate -->
+    <button class="evaluate-btn" onclick="evaluateGroundWater()">Evaluate</button>
+
+    <div class="output-section" id="output"></div>
+  </div>
+  <!-- History Button (Top Right Corner) -->
+<button class="history-btn" onclick="showHistory()">History</button>
+
+<!-- History Modal -->
+<div id="historyModal" class="history-modal">
+  <div class="history-content">
+    <span class="close-btn" onclick="closeHistory()">&times;</span>
+    <h2>📜 Evaluation History</h2>
+    <div id="historyData"></div>
+  </div>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
